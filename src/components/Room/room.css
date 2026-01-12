@@ -1,0 +1,109 @@
+.container-room {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 15% 15% 50% 20%;
+    justify-items: center;
+    align-items: center;
+    width: 100%;
+    min-height:100dvh;
+    max-height: 100dvh;
+    padding: 10px;
+    box-sizing: border-box; /* Важно! Чтобы padding не ломал расчет высоты */
+}
+
+.header-room {
+    display: grid;
+    grid-template-columns: 1fr 4fr 1fr;
+    justify-items: center;
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 20px;
+    border:#e0e0e0 solid 1px;
+    width: 100%;
+    height: 100%;
+}
+
+.header-title {
+    font-size: large;
+    color: #e0e0e0;
+}
+
+.room-info {
+    display: flex;
+    width: 60vw;
+    /* background: linear-gradient(rgb(0,0,0)0%, rgb(0,0,0)100%,); */
+    justify-content: space-around;
+    margin-left: 20vw;
+    margin-right: 20vw;
+    color:#e0e0e0;
+}
+
+.room-footer {
+    background: linear-gradient(rgb(192, 192, 192) 0%, white 100%);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: inherit;
+    height: 100%;
+    border-top-left-radius: 28px;
+    border-top-right-radius: 28px;
+}
+
+.ready-btn {
+    height: 30px;
+    margin: 5px 5px 5px 5px;
+    width: 15dvh;
+    font-weight: 900;
+    color: #121212;
+    background: linear-gradient(135deg, #D4AF37 0%, #F5D062 100%);
+    border-radius: 28px;
+    border: 2px solid #5A4B1A;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    cursor:pointer;
+    transition: all 0.3s ease;
+}
+.ready-btn:hover {
+    background: linear-gradient(135deg, #F5D062 0%, #D4AF37 100%);
+    box-shadow: 0 0 8px rgba(212, 175, 55, 0.7);
+}
+.ready-btn:active {
+    transform: translateY(3px);
+}
+
+.ready-btn:disabled {
+    cursor: not-allowed;
+    transform: translateY(0px);
+    background: linear-gradient(135deg, #403f3e 0%, #8a8881 100%);
+    box-shadow: none;
+    color: #e0e0e0;
+    font-weight: 400;
+}
+
+.leave-button {
+    margin: 5px 5px 5px 5px;
+    border-radius: 14px;
+    height: 30px;
+    width: 15dvh;
+    color: rgb(229, 142, 29);
+    background: linear-gradient(rgb(102, 49, 49) 0%, rgb(166, 5, 5) 100%);
+    border: 0;
+    cursor: pointer;
+}
+
+.leave-button:hover {
+    box-shadow: 0 0 8px rgba(212, 175, 55, 0.7);
+    transform: translateY(-2px);
+}
+
+.leave-button:active {
+    cursor: grabbing;
+}
+
+.leave-button:disabled {
+    cursor: not-allowed;
+    transform: translateY(0px);
+    background: linear-gradient(135deg, #403f3e 0%, #8a8881 100%);
+    box-shadow: none;
+    color: #e0e0e0;
+    font-weight: 400;
+}

@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    background-color: rgb(35, 35, 33);
+    min-height:100dvh;
+    max-height: 100dvh;
+    width: auto;
+}
+
+
+input {
+    width: 200px;
+    height: 16px;
+    margin: 10px;
+    background: #333333;
+    border: 0;
+    border-radius: 14px;
+    color: #e0e0e0;
+}
+
+select {
+    width: 200px;
+    height: 16px;
+    margin: 10px;
+    background: #333333;
+    border: 0;
+    border-radius: 14px;
+    color: #e0e0e0;
+}
+
+label {
+    display: block;
+    color: #e0e0e0;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(6, 1fr);
+    justify-items: center;
+    align-items: center;
+    height: 100dvh;
+    width: 100%;
+    gap: 8px;
+    padding: 10px;
+}
+
+/* @media (max-width: 500px) {
+    .container {
+        grid-template-rows: repeat(auto-fit, minmax(60px, 1fr));
+    }
+} */
+
+.btn {
+    margin: 5px 5px 5px 5px;
+    width: 15dvh;
+    font-weight: 900;
+    color: #121212;
+    background: linear-gradient(135deg, #D4AF37 0%, #F5D062 100%);
+    border-radius: 28px;
+    border: 2px solid #5A4B1A;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    cursor:pointer;
+    transition: all 0.3s ease;
+}
+.btn:hover {
+    background: linear-gradient(135deg, #F5D062 0%, #D4AF37 100%);
+    box-shadow: 0 0 8px rgba(212, 175, 55, 0.7);
+}
+.btn:active {
+    transform: translateY(3px);
+}
+
+.btn:disabled {
+    cursor: not-allowed;
+    transform: translateY(0px);
+    background: linear-gradient(135deg, #403f3e 0%, #8a8881 100%);
+    box-shadow: none;
+    color: #e0e0e0;
+    font-weight: 400;
+}
+
+.txt {
+    border-color: #D4AF37;
+    color: #e0e0e0;
+    align-self: center;
+}
+
+.error-container {
+    height: 100vh;
+}
+.error-box {
+    background-color: rgba(0, 0, 0, 0.2);
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 35vh;
+    margin-left: 20vw;
+    margin-right: 20vw;
+}
+.error-message {
+    margin-top: 5px;
+    font-weight: 500;
+    color: rgb(187, 28, 28);
+}

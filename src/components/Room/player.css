@@ -1,0 +1,35 @@
+.players-container {
+    display: flex;
+    grid-template-rows: 1fr;
+    gap: 10px;
+    width: 100%;
+    height: 100%;
+    justify-content: space-around;
+}
+
+.player-box {
+    display: flex;
+    height: inherit;
+    flex-grow:inherit;
+    flex-direction: column;
+    align-items: center;
+    /* display: grid;
+    grid-template-rows: 3fr 1fr 1fr; */
+}
+.player-avatar {
+    border-radius: 50%;
+    border: white solid 1px;
+    max-height: 60%;
+    object-fit: cover;
+}
+
+.player-avatar-timer {
+    border: rgb(0, 248, 0) solid 2px;
+    border-radius: 50%;
+    max-height: 60%;
+    object-fit: cover;
+}
+
+.ready {
+    border: rgb(152, 253, 0) solid 5px;
+}
